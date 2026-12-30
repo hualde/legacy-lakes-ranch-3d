@@ -1,0 +1,520 @@
+{
+ "property": {
+  "name": "Legacy Lakes Ranch",
+  "acres": 2922,
+  "price": "$37,620,750",
+  "county": "Burnet County, Texas",
+  "town": "Lampasas, Texas",
+  "brokerage": "TX Real Estate Team",
+  "listingUrl": "https://www.txrealestate.com/featured-listings/legacy-lakes-ranch/",
+  "elevationRangeFt": [
+   1052,
+   1285
+  ],
+  "assessedAcres": 2837.9,
+  "gisAcres": 2931,
+  "parcelsCount": 13,
+  "creekMiles": 2.0,
+  "drawMiles": 14.7,
+  "pondsHoldingWater": 82,
+  "waterAcres": 46.0,
+  "lakeAcresInPhoto": 14.1,
+  "highwayFrontageMiles": 1.3
+ },
+ "origin": {
+  "lon": -98.10073,
+  "lat": 30.96775,
+  "mPerDegLon": 95536.462382236,
+  "mPerDegLat": 110869.57721278057,
+  "baseElevationM": 320.64
+ },
+ "inner": {
+  "minE": -4032.0,
+  "maxE": 4032.0,
+  "minN": -4032.0,
+  "maxN": 4032.0,
+  "nx": 1345,
+  "nz": 1345,
+  "minElevM": 301.10296630859375,
+  "maxElevM": 423.7395935058594,
+  "step": 6.0
+ },
+ "outer": {
+  "minE": -35064.0,
+  "maxE": 35064.0,
+  "minN": -35064.0,
+  "maxN": 35064.0,
+  "nx": 1949,
+  "nz": 1949,
+  "minElevM": 195.68728637695312,
+  "maxElevM": 511.7618103027344,
+  "step": 36.0,
+  "holeCol0": 862,
+  "holeCol1": 1086,
+  "holeRow0": 862,
+  "holeRow1": 1086
+ },
+ "sky": {
+  "minE": -129600.0,
+  "maxE": 129600.0,
+  "minN": -129600.0,
+  "maxN": 129600.0,
+  "nx": 721,
+  "nz": 721,
+  "minElevM": -2143.770751953125,
+  "maxElevM": 462.05096435546875,
+  "step": 360.0
+ },
+ "blockSize": 1008.0,
+ "blocks": [
+  [
+   3,
+   2
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   5
+  ]
+ ],
+ "chm": {
+  "nx": 1152,
+  "nz": 1152,
+  "maxHeightM": 25.5
+ },
+ "trees": {
+  "heightStep": 0.1,
+  "coreScale": 0.16,
+  "panoramaScale": 1.0
+ },
+ "stats": {
+  "treeCount": 415684,
+  "hydroSegments": 495,
+  "roadsCount": 1122,
+  "buildingsCount": 115
+ },
+ "qualityAudit": {
+  "totalPlants": 415684,
+  "totalTrees": 394636,
+  "onRanchTrees": 66064,
+  "onRanchShrubs": 21048,
+  "crownsDetected": 262662,
+  "lowBrush": 10414,
+  "asheJuniper": 153430,
+  "honeyMesquite": 25430,
+  "liveOak": 163936,
+  "postOak": 37437,
+  "streamsideBrush": 3501,
+  "pecanElm": 6756,
+  "standingDead": 4146,
+  "mixedShrub": 10634,
+  "crownsTouchingRockyCreek": 0,
+  "crownsTouchingOtherCreeks": 0,
+  "crownsTouchingDraws": 0,
+  "crownsTouchingPonds": 0,
+  "crownsTouchingRoads": 0,
+  "crownsTouchingRoofs": 0,
+  "waterPolygonsChecked": 302,
+  "streamSegmentsChecked": 495,
+  "roadsChecked": 39,
+  "roofsChecked": 115
+ },
+ "anchors": {
+  "highPoint": [
+   -1988.0,
+   1384.0
+  ],
+  "creeks": [
+   {
+    "name": "North Rocky Creek",
+    "at": [
+     -922.9,
+     -1514.8
+    ]
+   },
+   {
+    "name": "North Rocky Creek",
+    "at": [
+     4.9,
+     -1363.5
+    ]
+   },
+   {
+    "name": "North Rocky Creek",
+    "at": [
+     900.0,
+     -1416.4
+    ]
+   },
+   {
+    "name": "North Rocky Creek",
+    "at": [
+     1383.8,
+     -1303.6
+    ]
+   }
+  ],
+  "peaks": [
+   [
+    "Cedar Top Peak",
+    -15084,
+    15660,
+    1506
+   ],
+   [
+    "Anderson Mountain",
+    19512,
+    18828,
+    1226
+   ],
+   [
+    "Hog Mountain",
+    18648,
+    18360,
+    1222
+   ],
+   [
+    "Pilot Knob",
+    19296,
+    -22824,
+    1211
+   ],
+   [
+    "Lookout Mountain",
+    -24480,
+    -3564,
+    1585
+   ],
+   [
+    "Rattlesnake Hill",
+    22896,
+    16452,
+    1167
+   ],
+   [
+    "Twin Mountains",
+    16308,
+    22968,
+    1255
+   ],
+   [
+    "Ivy Mountain",
+    23076,
+    7524,
+    1193
+   ],
+   [
+    "Hickman Knob",
+    24480,
+    -12924,
+    1107
+   ],
+   [
+    "Taylor Mountain",
+    12960,
+    12708,
+    1304
+   ],
+   [
+    "Bill Pickett Hill",
+    -26640,
+    -20808,
+    1283
+   ],
+   [
+    "Manere Mountain",
+    26568,
+    7056,
+    1159
+   ],
+   [
+    "Bald Knob",
+    20808,
+    -18000,
+    1166
+   ],
+   [
+    "Potato Hill",
+    -16776,
+    -17568,
+    1585
+   ],
+   [
+    "Herzog Mountain",
+    15012,
+    23040,
+    1261
+   ],
+   [
+    "Wolf Hill",
+    -24264,
+    1116,
+    1517
+   ],
+   [
+    "Green Mountain",
+    -19872,
+    -11448,
+    1502
+   ],
+   [
+    "Long Mountain",
+    -22860,
+    -7200,
+    1597
+   ],
+   [
+    "Knight Mountain",
+    -25560,
+    19764,
+    1669
+   ],
+   [
+    "Crossville Mountain",
+    25920,
+    13932,
+    1097
+   ],
+   [
+    "Carter Mountains",
+    -16200,
+    17280,
+    1549
+   ],
+   [
+    "Post Mountain",
+    -13752,
+    -23904,
+    1545
+   ],
+   [
+    "Lion Mountain",
+    -25056,
+    -16596,
+    1259
+   ],
+   [
+    "Cedar Mountain",
+    -21492,
+    -14472,
+    1409
+   ],
+   [
+    "Flat Top Peak",
+    -14220,
+    19584,
+    1530
+   ],
+   [
+    "Johhny Grave Mountain",
+    -20628,
+    -14400,
+    1441
+   ],
+   [
+    "Long Mountain",
+    13788,
+    23076,
+    1277
+   ],
+   [
+    "Sevenmile Mountain",
+    19188,
+    15048,
+    1243
+   ],
+   [
+    "Spider Mountain",
+    -22716,
+    -14688,
+    1424
+   ],
+   [
+    "Boys Peak",
+    -12456,
+    21456,
+    1469
+   ],
+   [
+    "Twin Sister Peaks",
+    -25272,
+    17784,
+    1619
+   ],
+   [
+    "Barnett Knob",
+    22140,
+    -22788,
+    1158
+   ],
+   [
+    "Waters Mountain",
+    -23220,
+    13824,
+    1594
+   ],
+   [
+    "Twin Mountains",
+    -15192,
+    23976,
+    1503
+   ],
+   [
+    "Bachelor Peak",
+    292,
+    2980,
+    1391
+   ],
+   [
+    "Messanger Mountain",
+    -26604,
+    21096,
+    1640
+   ],
+   [
+    "Antelope Mound",
+    21060,
+    26136,
+    1046
+   ],
+   [
+    "Tucker Knob",
+    24120,
+    -23400,
+    1147
+   ],
+   [
+    "Crawford Mountain",
+    8064,
+    21924,
+    1350
+   ]
+  ]
+ },
+ "horizon": [
+  {
+   "kind": "jet",
+   "title": "Burnet Municipal (KBMQ)",
+   "sub": "Jet A and FBO \u00b7 5,001 ft runway",
+   "at": [
+    -13173,
+    -25369
+   ],
+   "drive": "31 mi by road"
+  },
+  {
+   "kind": "jet",
+   "title": "Georgetown Executive (KGTU)",
+   "sub": "Private-jet FBO \u00b7 5,004 ft runway",
+   "at": [
+    40253,
+    -32035
+   ],
+   "drive": "41 mi by road"
+  },
+  {
+   "kind": "jet",
+   "title": "Austin-Bergstrom (KAUS)",
+   "sub": "International airport \u00b7 three private-jet FBOs",
+   "at": [
+    41162,
+    -85727
+   ],
+   "drive": "72 mi by road"
+  },
+  {
+   "kind": "town",
+   "title": "Lampasas, Texas",
+   "sub": "Nearest town \u00b7 light-aircraft airport north of it",
+   "at": [
+    -7736,
+    10649
+   ],
+   "drive": "8 mi by road"
+  },
+  {
+   "kind": "town",
+   "title": "Downtown Austin",
+   "sub": "The listing gives 55 minutes",
+   "at": [
+    34167,
+    -77670
+   ],
+   "drive": "61 mi by road"
+  },
+  {
+   "kind": "public",
+   "title": "Balcones Canyonlands Wildlife Refuge",
+   "sub": "Public refuge",
+   "at": [
+    1628,
+    -31960
+   ],
+   "drive": "18 mi away"
+  },
+  {
+   "kind": "public",
+   "title": "Colorado Bend State Park",
+   "sub": "Public park on the Colorado River",
+   "at": [
+    -32440,
+    6459
+   ],
+   "drive": "19 mi away"
+  },
+  {
+   "kind": "public",
+   "title": "Inks Lake State Park",
+   "sub": "Public park",
+   "at": [
+    -24031,
+    -24201
+   ],
+   "drive": "20 mi away"
+  }
+ ],
+ "sources": [
+  "Burnet Central Appraisal District parcels",
+  "USGS 3DEP 1 m elevation and 2023 lidar point cloud (TX CentralEast A23)",
+  "USDA NAIP, 2 July 2024, 4-band, 0.6 m",
+  "Meta / WRI canopy height v2",
+  "Copernicus Sentinel-2, July 2024 and January 2026",
+  "LANDFIRE 2023 vegetation types",
+  "USGS NHD, re-traced on lidar",
+  "USGS PAD-US",
+  "USGS GNIS",
+  "FEMA / ORNL USA Structures",
+  "OpenStreetMap contributors"
+ ]
+}
