@@ -21,8 +21,8 @@
       rel="stylesheet"
     />
     <script data-goatcounter="https://3dmapshualde.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <script type="module" crossorigin src="./assets/index-CYJw8AwN.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bt_SvX-u.css">
+    <script type="module" crossorigin src="./assets/index-CQnmI98y.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-I_7z7DGF.css">
   </head>
   <body>
     <div id="app">
@@ -59,9 +59,13 @@
       </div>
 
       <!-- Top-Left Property Title Card -->
-      <header class="hud-title-card">
-        <a class="hud-brand" href="https://acrestage.com/" target="_blank" rel="noopener"><img src="./favicon.svg" alt="" width="22" height="22" /><span class="brand"><span class="brand-acre">Acre</span><span class="brand-stage">Stage</span></span></a>
+      <header id="title-card" class="hud-title-card">
+        <div class="title-card-top">
+          <a class="hud-brand" href="https://acrestage.com/" target="_blank" rel="noopener"><img src="./favicon.svg" alt="" width="22" height="22" /><span class="brand"><span class="brand-acre">Acre</span><span class="brand-stage">Stage</span></span></a>
+          <button id="btn-toggle-title" class="icon-btn" title="Minimize card" aria-label="Minimize property card" aria-expanded="true">−</button>
+        </div>
         <h1 class="property-name">Legacy Lakes Ranch</h1>
+        <div id="title-card-body" class="title-card-body">
         <div class="property-meta">Lampasas, Texas (Burnet County) · $37,620,750</div>
         <div class="tract-bar" role="group" aria-label="Ranch areas">
           <button class="tract-btn active" data-tract="">Entire Ranch</button>
@@ -82,6 +86,7 @@
           <a class="badge badge-link" href="https://www.txrealestate.com/featured-listings/legacy-lakes-ranch/" target="_blank" rel="noopener noreferrer">Listing ↗</a>
         </div>
         <a class="cta" href="https://acrestage.com/#stage-now" target="_blank" rel="noopener">Stage a Listing in 48h →</a>
+        </div>
       </header>
 
       <!-- Top-Right Control Panel Toggle + Drawer -->
@@ -297,14 +302,21 @@
 
       <!-- Bottom dock: caption, tools, viewpoints, disclaimer -->
       <div class="dock">
+        <div id="nav-help-popup" class="nav-help hidden" role="dialog" aria-label="3D navigation controls">
+          <div class="nav-help-row nav-help-desktop"><b>Drag</b> orbit <i></i> <b>Right-drag</b> move <i></i> <b>Scroll</b> zoom</div>
+          <div class="nav-help-row nav-help-touch"><b>1 finger</b> orbit <i></i> <b>2 fingers</b> move &amp; zoom</div>
+          <button id="btn-close-nav-help" title="Dismiss" aria-label="Dismiss controls guide">×</button>
+        </div>
         <div id="preset-caption" class="preset-caption" aria-live="polite"></div>
         <a class="cta cta-dock" href="https://acrestage.com/#stage-now" target="_blank" rel="noopener">Stage a Listing in 48h →</a>
         <div class="tools" role="group" aria-label="Tools">
           <button class="chip" id="btn-tour">▶ Auto-Tour</button>
+          <button class="chip chip-music hidden" id="btn-music" title="Turn music off" aria-label="Turn music off">♪</button>
           <button class="chip" id="btn-measure" aria-pressed="false">Measure</button>
           <button class="chip" id="btn-topo" aria-pressed="false">Topo Lines</button>
           <button class="chip" id="btn-film">Ranch Film</button>
           <button class="chip" id="btn-share">Share View</button>
+          <button class="chip chip-help" id="btn-nav-help" aria-pressed="false" title="Mouse &amp; touch controls" aria-label="Mouse and touch controls">?</button>
           <button class="chip chip-layers" id="btn-layers">Layers</button>
         </div>
         <nav class="hud-presets" id="presets" aria-label="Camera viewpoints"></nav>
